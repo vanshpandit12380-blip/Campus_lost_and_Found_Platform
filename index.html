@@ -1,0 +1,246 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Lost & Found</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#lost">Report Lost</a>
+<a href="#found">Report Found</a>
+<a href="#browse">Browse</a>
+<a href="#claim">Claim</a>
+<a href="#status">Status</a>
+<a href="#about">About</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<h1>Campus Lost & Found System</h1>
+<p>Find It. Report It. Return It.</p>
+
+<a href="#lost" class="btn">Report Lost Item</a>
+<a href="#browse" class="btn">Find an Item</a>
+</section>
+
+<div class="container">
+
+<section>
+<h2>Project Objective</h2>
+<p>
+Build a centralized campus lost-and-found platform for reporting,
+searching and claiming items.
+</p>
+</section>
+
+<section>
+<h2>Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📢 Post Items</h3>
+<p>Report lost or found belongings.</p>
+</div>
+
+<div class="card">
+<h3>🔎 Search & Filter</h3>
+<p>Find items by category, location and date.</p>
+</div>
+
+<div class="card">
+<h3>🛡️ Safe Claims</h3>
+<p>Verify ownership before returning items.</p>
+</div>
+
+<div class="card">
+<h3>📋 Status Tracking</h3>
+<p>Track your report and claim.</p>
+</div>
+
+<div class="card">
+<h3>👨‍💼 Admin</h3>
+<p>Review and manage reports.</p>
+</div>
+
+<div class="card">
+<h3>🔔 Notifications</h3>
+<p>Receive important updates.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<p>Report → Search → Claim → Recover</p>
+</section>
+
+<!-- LOST -->
+<section id="lost">
+<h2>Report Lost Item</h2>
+
+<form id="lostForm">
+
+<input id="lostName" placeholder="Student Name" required>
+
+<input placeholder="Student ID" required>
+
+<input placeholder="Item Name" required>
+
+<select>
+<option>Electronics</option>
+<option>Wallet</option>
+<option>Documents</option>
+<option>Bag</option>
+<option>Watch</option>
+<option>Other</option>
+</select>
+
+<input placeholder="Location Lost">
+
+<input type="date">
+
+<input type="file" accept="image/*">
+
+<textarea placeholder="Describe the item"></textarea>
+
+<button type="submit">Submit Lost Report</button>
+
+</form>
+</section>
+
+<!-- FOUND -->
+<section id="found">
+<h2>Report Found Item</h2>
+
+<form id="foundForm">
+
+<input placeholder="Your Name" required>
+
+<input placeholder="Item Name" required>
+
+<select>
+<option>Electronics</option>
+<option>Wallet</option>
+<option>Documents</option>
+<option>Bag</option>
+<option>Watch</option>
+<option>Other</option>
+</select>
+
+<input placeholder="Location Found" required>
+
+<input type="date">
+
+<input type="file" accept="image/*">
+
+<textarea placeholder="Describe the found item"></textarea>
+
+<button type="submit">Submit Found Report</button>
+
+</form>
+</section>
+
+<!-- BROWSE -->
+<section id="browse">
+
+<h2>Browse Lost & Found Items</h2>
+
+<input id="search" placeholder="🔎 Search items...">
+
+<div class="cards" id="items">
+
+<div class="card item">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80">
+<h3>💻 Black Laptop</h3>
+<p>Status: Lost</p>
+<p>Location: Library</p>
+<p>Date: 18 Nov 2026</p>
+<a href="#claim" class="smallbtn">Claim Item</a>
+</div>
+
+<div class="card item">
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80">
+<h3>👛 Brown Wallet</h3>
+<p>Status: Found</p>
+<p>Location: Cafeteria</p>
+<p>Date: 19 Nov 2026</p>
+<a href="#claim" class="smallbtn">Claim Item</a>
+</div>
+
+<div class="card item">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80">
+<h3>🎒 Black Backpack</h3>
+<p>Status: Lost</p>
+<p>Location: Computer Lab</p>
+<p>Date: 20 Nov 2026</p>
+<a href="#claim" class="smallbtn">Claim Item</a>
+</div>
+
+<div class="card item">
+<img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80">
+<h3>🎧 Earphones</h3>
+<p>Status: Found</p>
+<p>Location: Library</p>
+<p>Date: 21 Nov 2026</p>
+<a href="#claim" class="smallbtn">Claim Item</a>
+</div>
+
+</div>
+</section>
+
+<!-- CLAIM -->
+<section id="claim">
+<h2>Claim Item</h2>
+
+<form id="claimForm">
+
+<input placeholder="Your Name" required>
+
+<input placeholder="Student ID" required>
+
+<input placeholder="Item Name" required>
+
+<input placeholder="Where did you lose it?">
+
+<input placeholder="Describe a unique feature">
+
+<textarea placeholder="Additional Information"></textarea>
+
+<button type="submit">Submit Claim</button>
+
+</form>
+</section>
+
+
+<!-- STATUS -->
+<section id="status">
+
+<h2>Status Tracking</h2>
+
+<div id="statusReports">
+
+    <div class="card">
+        <h3>📋 No Reports</h3>
+        <p>No reports have been submitted yet.</p>
+    </div>
+
+</div>
+
+</section>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
