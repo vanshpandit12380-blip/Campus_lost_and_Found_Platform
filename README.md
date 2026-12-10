@@ -5,6 +5,9 @@
 **Campus Lost and Found** is a web based platform helps students to fetch their lost belongings those missed in daily rushing routine between classes. It is simple user-friendly interface that saves their time and efforts by providing a centralized space where students can report and search for there items.
 
 
+![Website Preview](homepage.png)
+
+
 ## About the Project
 
 
