@@ -26,11 +26,11 @@ Students lose their belongings during their daily activities in campus. Finding 
 ## Features
 
 
--Post Items
--Search & Filter
--Safe Claims
--Status Tracking
--Admin
--Notifications
+- Post Items
+- Search & Filter
+- Safe Claims
+- Status Tracking
+- Admin
+- Notifications
 
 
