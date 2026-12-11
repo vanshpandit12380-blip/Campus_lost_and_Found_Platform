@@ -18,10 +18,12 @@
 
 Campus Lost and Found is a project developed by using HTML, CSS & JS. It is developed to make process find respective belongings easy for students. The main aim of this project is to save time and reducing searching efforts. 
 
+
 ## Problem Statement
 
 
 Students lose their belongings during their daily activities in campus. Finding these items is difficult on such a large campus and there is no other centralized platform for students where they can search or report for items lost and found.
+
 
 ## Objectives
 
@@ -30,6 +32,7 @@ Students lose their belongings during their daily activities in campus. Finding 
 - To save efforts.
 - To make searching easier.
 - To help students find lost items.
+
 
 ## Features
 
@@ -42,3 +45,20 @@ Students lose their belongings during their daily activities in campus. Finding 
 - Notifications
 
 
+## How to Use
+
+
+1. Open the website.
+2. Go to browsing section.
+3. Fill the details of item you want to search or report.
+4. Upload the photo of item.
+5.  Submit your report.
+6.  Check item status.
+
+
+## Team Members
+
+
+- Vansh
+- Himmat Virk
+- Adit Chauhan
